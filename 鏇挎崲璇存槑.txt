@@ -1,0 +1,10 @@
+MASTER PARTS SHOP 网站更新说明
+
+已更新：
+1. WhatsApp Business 联系号码：+62 852-8271-2763
+2. 所有 WhatsApp 联系按钮均已连接到 https://wa.me/6285282712763
+3. 页脚显示 Jakarta, Indonesia、24 小时营业及 WhatsApp 联系号码
+4. 页眉加入从你提供的 WhatsApp Business 截图裁切的商家头像
+5. 页面右下角增加固定 WhatsApp 联系按钮
+
+发布：将本文件夹内的全部文件上传到 GitHub 仓库根目录，覆盖旧文件；GitHub Pages 选择 main 分支和 /(root)。

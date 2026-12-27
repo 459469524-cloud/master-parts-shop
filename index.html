@@ -2,59 +2,90 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="MASTER PARTS SHOP Jakarta — LED display parts, refrigeration parts, CCTV parts and power tools. Open 24 hours.">
-<title>MASTER PARTS SHOP | Jakarta</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="MASTER PARTS SHOP Jakarta — LED display solutions, refrigeration parts, CCTV equipment and power tools in Indonesia.">
+<title>MASTER PARTS SHOP | Jakarta, Indonesia</title>
 <style>
-:root{--navy:#101b35;--blue:#1769e0;--orange:#ff8b35;--ink:#172033;--muted:#667085;--bg:#f5f7fb}
-*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
-header{background:var(--navy);color:#fff;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;gap:16px}
-.brand{font-size:20px;font-weight:800;letter-spacing:1px}.open{font-size:13px;color:#b9d2ff}
-.hero{padding:76px 6%;background:linear-gradient(120deg,#101b35 0%,#173c79 65%,#1769e0 100%);color:white}
-.hero small{color:#ffb16f;font-weight:bold;letter-spacing:2px}.hero h1{font-size:clamp(36px,7vw,64px);line-height:1.05;margin:16px 0}.hero p{max-width:650px;color:#e2eaff;font-size:18px}
-.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}.btn{display:inline-block;padding:13px 20px;border-radius:9px;text-decoration:none;font-weight:bold}.primary{background:#20c76a;color:#062c18}.secondary{border:1px solid #9bb9ef;color:#fff}
-main{max-width:1100px;margin:auto;padding:48px 6%}.section-title{font-size:30px;margin:0 0 8px}.sub{color:var(--muted);margin:0 0 26px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}.card{background:#fff;border:1px solid #e5eaf2;border-radius:15px;padding:24px;box-shadow:0 8px 25px #14264a0b}.symbol{font-size:30px}.card h3{margin:10px 0 6px}.card p{color:var(--muted);font-size:14px;margin:0}
-.about{margin-top:48px;background:#fff;border-radius:16px;padding:28px;border:1px solid #e5eaf2}
-.contact{margin-top:28px;background:#101b35;color:white;border-radius:16px;padding:30px}.contact p{color:#d6e0f4}.contact a{color:#9fc5ff}
-footer{text-align:center;color:#7b8495;padding:25px;font-size:13px}
-@media(max-width:600px){header{padding:16px 5%}.hero{padding:58px 5%}main{padding:38px 5%}}
+:root{--navy:#061a3d;--blue:#087cf0;--cyan:#16b9ef;--ink:#10254b;--muted:#63718a;--pale:#f3f7fd}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
+header{background:#061735;color:#fff;position:sticky;top:0;z-index:10;box-shadow:0 3px 18px #00122b30}
+.nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{font-weight:900;letter-spacing:.5px;font-size:20px;line-height:1.05}.brand span{display:block;color:#27a8ff;font-size:11px;letter-spacing:2px;margin-top:5px}
+nav{display:flex;gap:25px;align-items:center;font-size:14px}nav a:hover{color:#5fc8ff}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:9px;background:var(--blue);color:white;font-weight:700;border:0;cursor:pointer}
+.btn.outline{background:transparent;border:1px solid #b8d6ff;color:white}.btn.green{background:#16b95a}
+.hero{color:#fff;background:linear-gradient(90deg,#041633 0%,#061c40dc 38%,#061c4040 100%),url('assets/hero-jakarta.jpg') center/cover;min-height:390px;display:flex;align-items:center}
+.hero-content{padding:60px 0;max-width:570px}.eyebrow{color:#ffbd6d;font-weight:800;letter-spacing:2px;font-size:12px}
+h1{font-size:clamp(38px,6vw,62px);line-height:1.02;margin:18px 0}.hero h1 span{color:#24b9ff}.hero p{font-size:17px;line-height:1.65;color:#e0eaff}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+section{padding:58px 0}.section-title{text-align:center;margin:0 0 8px;font-size:32px}.section-sub{text-align:center;color:var(--muted);margin:0 0 30px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{border:1px solid #dce6f4;border-radius:13px;overflow:hidden;background:white;box-shadow:0 8px 24px #173b6810}
+.card img{width:100%;height:165px;object-fit:cover;display:block}.card-body{padding:18px}.card h3{margin:0 0 9px;font-size:18px}.card p{color:var(--muted);font-size:14px;line-height:1.55;margin:0 0 13px}.more{color:#087cf0;font-weight:700;font-size:13px}
+.features{background:#eaf3ff}.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}
+.feature{background:#fff;border:1px solid #d9e7f8;border-radius:12px;padding:22px;text-align:center;font-weight:700}.feature b{display:block;color:#087cf0;font-size:26px;margin-bottom:8px}
+.cases{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.case{position:relative;border-radius:12px;overflow:hidden;min-height:185px;background:#dce8f8}.case img{width:100%;height:210px;object-fit:cover;display:block}.case span{position:absolute;bottom:0;left:0;right:0;padding:12px;color:#fff;background:linear-gradient(transparent,#061735e8);font-size:13px;font-weight:700}
+.note{font-size:12px;color:#7a879b;text-align:center;margin-top:14px}
+.contact{background:linear-gradient(110deg,#061735,#0b3a78);color:white}.contact-inner{display:flex;align-items:center;justify-content:space-between;gap:25px}.social-contact{display:flex;align-items:center;justify-content:center;gap:28px;margin:30px auto 0;padding:24px;background:#fff;color:var(--ink);border-radius:16px;max-width:650px}.social-contact img{width:210px;height:210px;object-fit:contain;background:#fff;border-radius:8px}.social-contact h3{margin:0 0 8px}.social-contact p{color:var(--muted);line-height:1.55;margin:0 0 14px}.social-contact .btn{margin-top:4px}.contact h2{font-size:30px;margin:0 0 8px}.contact p{color:#d8e6ff;line-height:1.6}
+footer{background:#04132d;color:#d8e5fa;padding:30px 0;font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.small{color:#91a4c4}
+@media(max-width:800px){nav{gap:12px;font-size:12px}.grid,.cases{grid-template-columns:repeat(2,1fr)}.feature-grid{grid-template-columns:repeat(2,1fr)}.hero{min-height:420px}.hero-content{padding:50px 0}}
+@media(max-width:520px){.social-contact{flex-direction:column;text-align:center;gap:14px}.social-contact img{width:230px;height:230px}.nav{padding:13px 0;align-items:flex-start}.brand{font-size:17px}nav{display:none}.grid,.cases{grid-template-columns:1fr}.card img{height:190px}.section-title{font-size:27px}section{padding:42px 0}.contact-inner{display:block}.contact .btn{margin-top:10px}}
 </style>
 </head>
 <body>
-<header><div class="brand">MASTER PARTS SHOP</div><div class="open">JAKARTA · OPEN 24 HOURS</div></header>
-<section class="hero">
-<small>JAKARTA · INDONESIA</small>
-<h1>Quality Parts,<br>Better Service.</h1>
-<p>Suku Cadang Berkualitas, Layanan Profesional. Your source for display technology, refrigeration components, CCTV equipment and power tools.</p>
-<div class="actions">
-<a class="btn primary" href="https://wa.me/6285282712763">Chat via WhatsApp</a>
-<a class="btn secondary" href="#products">Explore Products</a>
-</div>
-</section>
+<header><div class="wrap nav">
+  <a class="brand" href="#"><img src="assets/whatsapp-business-avatar.jpg" alt="MASTER PARTS SHOP" style="width:38px;height:38px;object-fit:cover;border-radius:50%;vertical-align:middle;margin-right:9px;border:2px solid #8bbfff">MASTER PARTS SHOP<span>JAKARTA · INDONESIA</span></a>
+  <nav><a href="#">Home</a><a href="#products">Products</a><a href="#cases">Cases</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <!-- WhatsApp Business contact -->
+  <a class="btn green" href="https://wa.me/6285282712763" target="_blank" rel="noopener">Chat via WhatsApp</a>
+</div></header>
+
 <main>
-<section id="products">
-<h2 class="section-title">Our Product Categories</h2>
-<p class="sub">Product range available at MASTER PARTS SHOP, Jakarta.</p>
-<div class="grid">
-<article class="card"><div class="symbol">▦</div><h3>LED Display Parts</h3><p>Indoor full-color P2.5, P1.86, P1.5, P1.25 and P0.9; outdoor P4 and P2.5; crystal film, grille, holographic and custom-shaped displays.</p></article>
-<article class="card"><div class="symbol">❄</div><h3>Refrigeration Parts</h3><p>Parts and components for commercial cooling and refrigeration equipment.</p></article>
-<article class="card"><div class="symbol">◉</div><h3>CCTV Parts</h3><p>Surveillance equipment, accessories and related components.</p></article>
-<article class="card"><div class="symbol">⚒</div><h3>Power Tools</h3><p>Tools and accessories for installation, maintenance and repair work.</p></article>
+<section class="hero"><div class="wrap hero-content">
+  <div class="eyebrow">JAKARTA · INDONESIA</div>
+  <h1>Quality Parts,<br><span>Better Service.</span></h1>
+  <p>Suku Cadang Berkualitas, Layanan Profesional.<br>
+  Your source for LED display technology, refrigeration components, CCTV equipment and power tools.</p>
+  <div class="actions"><a class="btn green" href="https://wa.me/6285282712763" target="_blank" rel="noopener">Chat via WhatsApp</a><a class="btn outline" href="#products">Explore Products →</a></div>
+</div></section>
+
+<section id="products"><div class="wrap">
+  <h2 class="section-title">Our Product Categories</h2><p class="section-sub">Product range available at MASTER PARTS SHOP, Jakarta.</p>
+  <div class="grid">
+    <article class="card"><img src="assets/led-display.jpg" alt="Indoor LED display concept"><div class="card-body"><h3>LED Display Parts</h3><p>Indoor full-color P2.5, P1.86, P1.5, P1.25 and P0.9; outdoor P4 and P2.5, crystal film, grille, holographic and custom-shaped displays.</p><a class="more" href="#contact">Ask for details →</a></div></article>
+    <article class="card"><img src="assets/refrigeration.jpg" alt="Commercial refrigeration concept"><div class="card-body"><h3>Refrigeration Parts</h3><p>Parts and components for commercial cooling and refrigeration equipment.</p><a class="more" href="#contact">Ask for details →</a></div></article>
+    <article class="card"><img src="assets/cctv.jpg" alt="CCTV camera concept"><div class="card-body"><h3>CCTV Parts</h3><p>Surveillance equipment, accessories and related components.</p><a class="more" href="#contact">Ask for details →</a></div></article>
+    <article class="card"><img src="assets/power-tools.jpg" alt="Power tools concept"><div class="card-body"><h3>Power Tools</h3><p>Tools and accessories for installation, maintenance and repair work.</p><a class="more" href="#contact">Ask for details →</a></div></article>
+  </div>
+</div></section>
+
+<section class="features" id="about"><div class="wrap">
+  <h2 class="section-title">Why Choose MASTER PARTS SHOP?</h2><p class="section-sub">Practical product support for customers in Jakarta and across Indonesia.</p>
+  <div class="feature-grid"><div class="feature"><b>✦</b>Quality Products</div><div class="feature"><b>⚙</b>Professional Service</div><div class="feature"><b>↯</b>Fast Response</div><div class="feature"><b>◎</b>Local Support in Indonesia</div></div>
+</div></section>
+
+<section id="cases"><div class="wrap">
+  <h2 class="section-title">Project & Product Gallery</h2><p class="section-sub">Illustrative AI-generated visuals — replace with your own project photos anytime.</p>
+  <div class="cases">
+    <div class="case"><img src="assets/case-indoor-led.jpg" alt="Indoor LED display illustrative image"><span>Indoor LED Display · Concept Visual</span></div>
+    <div class="case"><img src="assets/case-outdoor-led.jpg" alt="Outdoor LED display illustrative image"><span>Outdoor LED Display · Concept Visual</span></div>
+    <div class="case"><img src="assets/case-airport-led.jpg" alt="Large venue LED display illustrative image"><span>Large Venue Display · Concept Visual</span></div>
+    <div class="case"><img src="assets/case-crystal-film.jpg" alt="Transparent LED display illustrative image"><span>Transparent Display · Concept Visual</span></div>
+  </div>
+  <p class="note">Images are illustrative design samples, not verified customer installations.</p>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap contact-inner">
+  <div><h2>Get in Touch</h2><p>Contact us to check product availability, specifications and service support.</p></div>
+  <a class="btn green" href="https://wa.me/6285282712763" target="_blank" rel="noopener">Chat via WhatsApp</a>
 </div>
-</section>
-<section class="about">
-<h2 class="section-title">Professional Products & Service</h2>
-<p>MASTER PARTS SHOP serves customers in Jakarta and across Indonesia with a practical range of industrial parts and equipment. Contact us to check product availability and specifications.</p>
-<p><strong>Also available:</strong> Conference displays · Digital advertising players · Commercial display solutions.</p>
-</section>
-<section class="contact">
-<h2 class="section-title">Contact MASTER PARTS SHOP</h2>
-<p>Jakarta, Indonesia · Open 24 hours</p>
-<p>WhatsApp: <a href="https://wa.me/6285282712763">+62 852 8271 2763</a></p>
-<a class="btn primary" href="https://wa.me/6285282712763?text=Hello%20MASTER%20PARTS%20SHOP%2C%20I%20would%20like%20to%20ask%20about%20your%20products.">Send an Inquiry</a>
+<div class="social-contact">
+  <img src="assets/wechat-qr.jpg" alt="MASTER PARTS SHOP WeChat QR code">
+  <div><h3>Add us on WeChat</h3><p>Scan this QR code with WeChat to add Hayden and contact MASTER PARTS SHOP.</p><span class="small">WeChat · Hayden</span></div>
+</div>
 </section>
 </main>
-<footer>© 2026 MASTER PARTS SHOP · Jakarta, Indonesia</footer>
-</body>
-</html>
+<footer><div class="wrap foot"><div><strong>MASTER PARTS SHOP</strong><p class="small">Quality Parts, Better Service.</p></div><div>Jakarta, Indonesia<br>WhatsApp: +62 852-8271-2763<br><span class="small">Open 24 Hours · WhatsApp Business</span></div><div class="small">© 2026 MASTER PARTS SHOP. All rights reserved.</div></div></footer>
+<a href="https://wa.me/6285282712763" target="_blank" rel="noopener" aria-label="Chat with MASTER PARTS SHOP on WhatsApp" style="position:fixed;right:18px;bottom:18px;z-index:20;background:#16b95a;color:#fff;padding:14px 18px;border-radius:999px;font-weight:700;box-shadow:0 5px 20px #001b3b40">WhatsApp · +62 852-8271-2763</a>
+</body></html>
