@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs><linearGradient id="room" x2="0" y2="1"><stop stop-color="#edf7ff"/><stop offset="1" stop-color="#c7d9e8"/></linearGradient><linearGradient id="screen" x2="1" y2="1"><stop stop-color="#087cf0"/><stop offset="1" stop-color="#21c3d5"/></linearGradient></defs>
+  <path fill="url(#room)" d="M0 0h640v360H0z"/><path fill="#d9e4ed" d="M0 279h640v81H0z"/>
+  <path fill="#3e5b77" d="M172 43h296v190H172z"/><path fill="url(#screen)" d="M184 55h272v166H184z"/>
+  <circle cx="318" cy="70" r="4" fill="#243d58"/><path fill="#fff" opacity=".78" d="M214 82h119v7H214zm0 17h93v6h-93z"/>
+  <circle cx="388" cy="112" r="24" fill="#ffd0a1"/><path fill="#fff" d="M350 178q2-40 38-40t38 40z"/><path fill="#51e4f0" d="M209 152h89v49h-89z"/><path fill="#fff" opacity=".83" d="M220 163h67v5h-67zm0 13h54v5h-54z"/>
+  <path fill="#586f85" d="M304 233h37v55h-37z"/><path fill="#3d5872" d="M244 288h160v16H244z"/>
+  <path fill="#8ea6bb" d="M70 249h127v14H70zM440 249h130v14H440z"/>
+  <path fill="#657f97" d="M87 262h11v51H87zm80 0h11v51h-11zm371 0h11v51h-11zm-80 0h11v51h-11z"/>
+</svg>
